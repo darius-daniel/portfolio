@@ -1,17 +1,16 @@
-'use client';
+"use client";
 
-import './globals.css';
-import { fira_code } from './lib/fonts';
-import Footer from './ui/footer';
-import Header from './ui/header';
-import { useState } from 'react';
-import Menu from './ui/menu';
-import { usePathname } from 'next/navigation';
-import { Geist } from "next/font/google";
+import "./globals.css";
+import Footer from "./ui/footer";
+import Header from "./ui/header";
+import { useState } from "react";
+import Menu from "./ui/menu";
+import { usePathname } from "next/navigation";
+import { Geist, Geist_Mono } from "next/font/google";
 import { cn } from "@/lib/utils";
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
-
+const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
+const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export default function RootLayout({
   children,
@@ -22,9 +21,9 @@ export default function RootLayout({
   const pathname = usePathname();
 
   return (
-    <html lang="en" className={cn("font-sans", geist.variable)}>
+    <html lang="en" className={cn(geist.className, geistMono.className)}>
       <body
-        className={`${fira_code.className} flex flex-col subpixel-antialiased bg-primary-2 text-white h-dvh max-w-h-dvh border-0.5 border-ash relative`}
+        className={`flex flex-col subpixel-antialiased bg-primary-2 text-white h-dvh max-w-h-dvh border-0.5 border-ash relative`}
       >
         <Header
           showMenu={{ value: showMenu, setValue: setShowMenu }}
