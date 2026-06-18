@@ -7,6 +7,11 @@ import Header from './ui/header';
 import { useState } from 'react';
 import Menu from './ui/menu';
 import { usePathname } from 'next/navigation';
+import { Geist } from "next/font/google";
+import { cn } from "@/lib/utils";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+
 
 export default function RootLayout({
   children,
@@ -17,7 +22,7 @@ export default function RootLayout({
   const pathname = usePathname();
 
   return (
-    <html lang="en">
+    <html lang="en" className={cn("font-sans", geist.variable)}>
       <body
         className={`${fira_code.className} flex flex-col subpixel-antialiased bg-primary-2 text-white h-dvh max-w-h-dvh border-0.5 border-ash relative`}
       >
