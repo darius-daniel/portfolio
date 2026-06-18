@@ -4,24 +4,23 @@ import { RiArrowRightSLine } from "@remixicon/react";
 import { fira_code } from "../lib/fonts";
 import { snippet1, snippet2 } from "../lib/snippets";
 import { BubbleBackground } from "@/components/animate-ui/components/backgrounds/bubble";
+import { geistMono } from "../layout";
 
 export default function Hero() {
   return (
     <BubbleBackground
       className="flex-auto lg:px-10 lg:flex lg:flex-row lg:justify-center bg-primary-2"
-      transition={{ stiffness: 10000, damping: 10000 }}
+      interactive
       colors={{
-        first: "233, 146, 135",
-        second: "254, 165, 95",
-        third: "67, 217, 173",
-        fourth: "201, 139, 223",
-        fifth: "58, 73, 164",
-        sixth: "77, 91, 206",
+        first: "67, 217, 173,",
+        second: "233, 146, 135",
+        third: "254, 165, 95",
+        fourth: "201, 139, 223,",
+        fifth: "58, 73, 164,",
+        sixth: "77, 91, 206,",
       }}
     >
-      <span className="lg:hidden">
-        <Blur />
-      </span>
+      <span className="lg:hidden"></span>
       <div className="px-8 mt-20 lg:px-4 lg:py-[84px] w-full lg:w-1/2 lg:min-w-fit font-medium">
         <p className="text-[18px] max-lg:mb-24 lg:tracking-tighter">
           Hi all. I am
@@ -40,7 +39,7 @@ export default function Hero() {
         <p className="text-secondary-1 mb-4 text-[14px]">
           {"// Find my profile on Github:"}
         </p>
-        <code className={`text-[14px] ${fira_code.className}`}>
+        <code className={`text-[14px] ${geistMono.className} font-medium`}>
           {" "}
           <span className="text-secondary-3">const</span>{" "}
           <span className="text-accent-2">githubLink</span> ={" "}
