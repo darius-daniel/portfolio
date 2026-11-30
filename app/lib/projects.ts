@@ -14,6 +14,13 @@ const projects = [
       "Developed a fullstack URL shortener with database storage and link analysis.",
     name: "_linkly",
   },
+  {
+    preview: "https://wrapped-in-joy.vercel.app/",
+    repo: "https://github.com/darius-daniel/wrapped-in-joy",
+    description:
+      "Developed a fullstack Christmas gift exchange application.",
+    name: "_wrapped-in-joy",
+  },
 ];
 
 export default projects;
